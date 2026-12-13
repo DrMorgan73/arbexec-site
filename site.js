@@ -6,9 +6,10 @@
   var SHARED = {
     es: {
       "skip": "Saltar al contenido",
-      "strip": "<strong>En piloto.</strong> ARBEXEC está incorporando ahora a un número reducido de organizaciones proveedoras.",
+      "nav.home": "Inicio",
       "nav.workflow": "Flujo de trabajo",
       "nav.capture": "Captura",
+      "nav.engines": "Motores",
       "nav.signin": "Iniciar sesión",
       "nav.why": "Por qué ARBEXEC",
       "nav.pilot": "Piloto",
@@ -16,9 +17,7 @@
       "nav.providers": "Para proveedores",
       "nav.demo": "Demostración",
       "nav.contact": "Contacto",
-      "footer.tag": "ARBEXEC prepara casos federales de IDR bajo la Ley Sin Sorpresas (No Surprises Act). La presentación la realiza una entidad IDR certificada.",
       "footer.rights": "© 2026 International Empire Consultants, Inc. ARBEXEC es un producto de IEC, Inc.",
-      "footer.home": "Inicio",
       "cta.demo": "Solicitar una demostración",
       "cta.workflow": "Ver el flujo de trabajo"
     }

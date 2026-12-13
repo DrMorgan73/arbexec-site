@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARBEXEC — Workflow</title>
+<meta name="description" content="The ARBEXEC workflow: intake, cited eligibility, open negotiation, packet assembly, certified-filer handoff, outcome tracking.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+<nav class="nav" aria-label="ARBEXEC pages">
+  <a class="nav-brand" href="index.html" aria-label="ARBEXEC home"><img src="assets/logo.webp" alt="ARBEXEC"></a>
+  <div class="nav-links">
+    <a href="index.html" data-i18n="nav.home">Home</a>
+    <a href="workflow.html" data-i18n="nav.workflow">Workflow</a>
+    <a href="capture.html" data-i18n="nav.capture">Capture</a>
+    <a href="engines.html" data-i18n="nav.engines">Engines</a>
+    <a href="why.html" data-i18n="nav.why">Why ARBEXEC</a>
+    <a href="pilot.html" data-i18n="nav.pilot">Pilot</a>
+    <a href="rules.html" data-i18n="nav.rules">The rulebook</a>
+    <a href="for-providers.html" data-i18n="nav.providers">For providers</a>
+    <a href="demo.html" data-i18n="nav.demo">Demo</a>
+    <a href="contact.html" data-i18n="nav.contact">Contact</a>
+    <a class="nav-signin" href="https://app.arbexec.com/portal/signin" data-i18n="nav.signin">Sign In</a>
+    <span class="lang-toggle" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="es" aria-pressed="false">ES</button>
+    </span>
+  </div>
+</nav>
+
+<main id="main">
+<section class="workflow section">
+  <div class="inner">
+    <p class="eyebrow" data-i18n="wf.eyebrow">Workflow</p>
+    <h2 data-i18n="wf.h2">From remittance chaos to a filing-ready packet.</h2>
+    <p class="lede" data-i18n="wf.lede">Six stages, one pipeline. Every case moves through the same guarded path — and a case can only move forward when the stage before it is complete.</p>
+    <div class="grid cols-3">
+      <div class="card">
+        <span class="step" data-i18n="wf.s1.k">Step 1 · Intake</span>
+        <h3 data-i18n="wf.s1.h">Connected, or uploaded</h3>
+        <p data-i18n="wf.s1.p">Two ways in. Connect your EHR: ARBEXEC pulls patient, encounter, coverage, claim, and payment context over FHIR R4 with SMART authorization, and cross-checks every claim against it. Or upload manually — 837 and 835 files, CSV, PDF remittances, and scanned paper, read by local OCR and fed into the same gated pipeline.</p>
+      </div>
+      <div class="card">
+        <span class="step" data-i18n="wf.s2.k">Step 2 · Eligibility</span>
+        <h3 data-i18n="wf.s2.h">A cited screen, every claim</h3>
+        <p><span data-i18n="wf.s2.p">Every claim is screened through eleven rule blocks. Each verdict — eligible, ineligible, or needs review — carries the rule and the citation behind it. A missing qualifying payment amount is flagged for review, never estimated. Workers' compensation, personal injury, Medicare, and Medicaid never enter the pipeline.</span> <span class="cite">45 CFR 149.510</span></p>
+      </div>
+      <div class="card">
+        <span class="step" data-i18n="wf.s3.k">Step 3 · Negotiation</span>
+        <h3 data-i18n="wf.s3.h">Open negotiation, tracked</h3>
+        <p><span data-i18n="wf.s3.p">The 30-business-day open negotiation window runs from the initial payment or denial, with the deadline always visible and a breach flagged the day it happens.</span> <span class="cite">45 CFR 149.510(b)(1)</span></p>
+      </div>
+      <div class="card">
+        <span class="step" data-i18n="wf.s4.k">Step 4 · Packet</span>
+        <h3 data-i18n="wf.s4.h">Packet assembly</h3>
+        <p data-i18n="wf.s4.p">The filing packet is assembled as an evidence document with a hash-verified manifest — what was handed off can be proven later, byte for byte.</p>
+      </div>
+      <div class="card">
+        <span class="step" data-i18n="wf.s5.k">Step 5 · Handoff</span>
+        <h3 data-i18n="wf.s5.h">Certified-filer handoff</h3>
+        <p data-i18n="wf.s5.p">ARBEXEC prepares; a certified IDR entity files. The handoff is a first-class, tracked step — not an email attachment and a hope.</p>
+      </div>
+      <div class="card">
+        <span class="step" data-i18n="wf.s6.k">Step 6 · Outcome</span>
+        <h3 data-i18n="wf.s6.h">Outcome &amp; payment tracking</h3>
+        <p data-i18n="wf.s6.p">Decisions, payment deadlines, and enforcement flags are tracked to closure. A breached deadline surfaces — it never silently rolls forward.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="wrap">  <div class="cta-row" style="margin-top:2.2rem">
+      <a class="btn btn-primary" href="capture.html" data-i18n="nav.capture">Capture</a>
+      <a class="btn btn-ghost" href="engines.html" data-i18n="nav.engines">Engines</a>
+  </div></section>
+</main>
+
+<footer class="footer">
+  <div class="inner">
+    <img src="assets/logo.webp" alt="ARBEXEC">
+    <p data-i18n="footer.rights">© 2026 International Empire Consultants, Inc. ARBEXEC is an IEC, Inc. product.</p>
+    <div class="links">
+      <a href="index.html" data-i18n="nav.home">Home</a>
+      <a href="workflow.html" data-i18n="nav.workflow">Workflow</a>
+      <a href="capture.html" data-i18n="nav.capture">Capture</a>
+      <a href="engines.html" data-i18n="nav.engines">Engines</a>
+      <a href="why.html" data-i18n="nav.why">Why ARBEXEC</a>
+      <a href="pilot.html" data-i18n="nav.pilot">Pilot</a>
+      <a href="rules.html" data-i18n="nav.rules">The rulebook</a>
+      <a href="for-providers.html" data-i18n="nav.providers">For providers</a>
+      <a href="demo.html" data-i18n="nav.demo">Demo</a>
+      <a href="contact.html" data-i18n="nav.contact">Contact</a>
+      <a href="https://app.arbexec.com/portal/signin" data-i18n="nav.signin">Sign In</a>
+      <a href="https://iecincglobal.com">IEC</a>
+      <a href="https://getmedexec.com">MEDEXEC</a>
+      <a href="https://www.getcuravia.com">CURAVIA</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+window.PAGE_I18N = {
+  es: {
+    "title": "ARBEXEC — Flujo de trabajo",
+    "wf.eyebrow": "Flujo de trabajo",
+    "wf.h2": "Del caos de las remesas a un paquete listo para presentar.",
+    "wf.lede": "Seis etapas, una sola línea. Cada caso avanza por el mismo camino protegido — y solo puede avanzar cuando la etapa anterior está completa.",
+    "wf.s1.h": "Conectado, o cargado",
+    "wf.s1.k": "Etapa 1 · Admisión",
+    "wf.s1.p": "Dos vías de entrada. Conecte su EHR: ARBEXEC extrae el contexto de paciente, encuentro, cobertura, reclamación y pago vía FHIR R4 con autorización SMART, y contrasta cada reclamación contra él. O cargue manualmente — archivos 837 y 835, CSV, remesas en PDF y papel escaneado, leídos por OCR local y alimentados a la misma línea protegida.",
+    "wf.s2.h": "Un examen citado, cada reclamación",
+    "wf.s2.k": "Etapa 2 · Elegibilidad",
+    "wf.s2.p": "Cada reclamación se examina a través de once bloques de reglas. Cada veredicto — elegible, no elegible o necesita revisión — lleva la regla y la cita que lo respalda. Un monto de pago calificado ausente se marca para revisión, nunca se estima. La compensación laboral, las lesiones personales, Medicare y Medicaid nunca entran en la línea.",
+    "wf.s3.h": "Negociación abierta, con seguimiento",
+    "wf.s3.k": "Etapa 3 · Negociación",
+    "wf.s3.p": "El período de negociación abierta de 30 días hábiles corre desde el pago inicial o la denegación, con el plazo siempre visible y el incumplimiento marcado el mismo día en que ocurre.",
+    "wf.s4.h": "Armado del paquete",
+    "wf.s4.k": "Etapa 4 · Paquete",
+    "wf.s4.p": "El paquete de presentación se arma como un documento de evidencia con un manifiesto verificado por hash — lo entregado puede probarse después, byte por byte.",
+    "wf.s5.h": "Entrega a la entidad certificada",
+    "wf.s5.k": "Etapa 5 · Entrega",
+    "wf.s5.p": "ARBEXEC prepara; una entidad IDR certificada presenta. La entrega es una etapa de primera clase, con seguimiento — no un adjunto de correo y una esperanza.",
+    "wf.s6.h": "Seguimiento de resultado y pago",
+    "wf.s6.k": "Etapa 6 · Resultado",
+    "wf.s6.p": "Las decisiones, los plazos de pago y las alertas de ejecución se siguen hasta el cierre. Un plazo incumplido sale a la superficie — nunca avanza en silencio."
+  }
+};
+</script>
+<script src="site.js"></script>
+</body>
+</html>

@@ -4,26 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ARBEXEC — The No Surprises Act IDR Packet Engine</title>
-<meta name="description" content="ARBEXEC prepares federal Independent Dispute Resolution (IDR) cases under the No Surprises Act for hospitals and practices: FHIR-connected and manual-upload intake, a cited eligibility screen for every case, a capture layer that sweeps whole remittance files for missed disputes, filing-ready packets, and handoff to a certified IDR entity.">
+<meta name="description" content="ARBEXEC prepares federal Independent Dispute Resolution (IDR) cases under the No Surprises Act for hospitals and practices. IEC prepares and qualifies. IEC does not file.">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
 
-<div class="pilot-strip" data-i18n="strip"><strong>In pilot.</strong> ARBEXEC is onboarding a small number of provider organizations now.</div>
-
-<nav class="nav" aria-label="Page sections">
+<nav class="nav" aria-label="ARBEXEC pages">
   <a class="nav-brand" href="index.html" aria-label="ARBEXEC home"><img src="assets/logo.webp" alt="ARBEXEC"></a>
   <div class="nav-links">
-    <a href="#workflow" data-i18n="nav.workflow">Workflow</a>
-    <a href="#capture" data-i18n="nav.capture">Capture</a>
-    <a href="#why" data-i18n="nav.why">Why ARBEXEC</a>
-    <a href="#pilot" data-i18n="nav.pilot">Pilot</a>
+    <a href="index.html" data-i18n="nav.home">Home</a>
+    <a href="workflow.html" data-i18n="nav.workflow">Workflow</a>
+    <a href="capture.html" data-i18n="nav.capture">Capture</a>
+    <a href="engines.html" data-i18n="nav.engines">Engines</a>
+    <a href="why.html" data-i18n="nav.why">Why ARBEXEC</a>
+    <a href="pilot.html" data-i18n="nav.pilot">Pilot</a>
     <a href="rules.html" data-i18n="nav.rules">The rulebook</a>
     <a href="for-providers.html" data-i18n="nav.providers">For providers</a>
-    <a href="#nda" data-i18n="nav.demo">Demo</a>
-    <a href="#contact" data-i18n="nav.contact">Contact</a>
+    <a href="demo.html" data-i18n="nav.demo">Demo</a>
+    <a href="contact.html" data-i18n="nav.contact">Contact</a>
     <a class="nav-signin" href="https://app.arbexec.com/portal/signin" data-i18n="nav.signin">Sign In</a>
     <span class="lang-toggle" role="group" aria-label="Language">
       <button type="button" data-lang="en" aria-pressed="true">EN</button>
@@ -33,16 +33,16 @@
 </nav>
 
 <main id="main">
-
 <section class="wrap hero" aria-labelledby="hero-title">
   <div>
     <p class="kicker" data-i18n="hero.kicker">The case-preparation platform for federal IDR</p>
     <h1 id="hero-title" data-i18n="hero.h1">From remittance to resolution.</h1>
     <p class="expansion" data-i18n="hero.expansion">ARBEXEC — the packet engine for Independent Dispute Resolution under the No Surprises Act (45 CFR 149.510).</p>
     <p class="sub" data-i18n="hero.sub">ARBEXEC prepares federal IDR cases for hospitals and practices with out-of-network payment disputes: it takes in your claims, screens every one against the federal rules, assembles the filing packet, and hands it to a certified IDR entity for filing.</p>
+    <p class="honest-line" data-i18n="hero.honest">IEC prepares and qualifies. IEC does not file.</p>
     <div class="cta-row">
-      <a class="btn btn-primary" href="#nda" data-i18n="cta.demo">Request a demonstration</a>
-      <a class="btn btn-ghost" href="#workflow" data-i18n="cta.workflow">Explore the workflow</a>
+      <a class="btn btn-primary" href="demo.html" data-i18n="cta.demo">Request a demonstration</a>
+      <a class="btn btn-ghost" href="workflow.html" data-i18n="cta.workflow">Explore the workflow</a>
     </div>
     <ul class="chips">
       <li data-i18n="chip.1">Every eligible case — no cherry-picking</li>
@@ -91,191 +91,38 @@
   <p data-i18n="ov.p">The federal windows are short, the paperwork is exact, and preparing a case by hand is slow — so eligible out-of-network disputes get skipped, and the money the No Surprises Act already provides for is left on the table. ARBEXEC closes that gap: the preparation is the product.</p>
 </section>
 
-<section class="workflow section" id="workflow">
-  <div class="inner">
-    <p class="eyebrow" data-i18n="wf.eyebrow">Workflow</p>
-    <h2 data-i18n="wf.h2">From remittance chaos to a filing-ready packet.</h2>
-    <p class="lede" data-i18n="wf.lede">Six stages, one pipeline. Every case moves through the same guarded path — and a case can only move forward when the stage before it is complete.</p>
-    <div class="grid cols-3">
-      <div class="card">
-        <span class="step" data-i18n="wf.s1.k">Step 1 · Intake</span>
-        <h3 data-i18n="wf.s1.h">Connected, or uploaded</h3>
-        <p data-i18n="wf.s1.p">Two ways in. Connect your EHR: ARBEXEC pulls patient, encounter, coverage, claim, and payment context over FHIR R4 with SMART authorization, and cross-checks every claim against it. Or upload manually — 837 and 835 files, CSV, PDF remittances, and scanned paper, read by local OCR and fed into the same gated pipeline.</p>
-      </div>
-      <div class="card">
-        <span class="step" data-i18n="wf.s2.k">Step 2 · Eligibility</span>
-        <h3 data-i18n="wf.s2.h">A cited screen, every claim</h3>
-        <p><span data-i18n="wf.s2.p">Every claim is screened through eleven rule blocks. Each verdict — eligible, ineligible, or needs review — carries the rule and the citation behind it. A missing qualifying payment amount is flagged for review, never estimated. Workers' compensation, personal injury, Medicare, and Medicaid never enter the pipeline.</span> <span class="cite">45 CFR 149.510</span></p>
-      </div>
-      <div class="card">
-        <span class="step" data-i18n="wf.s3.k">Step 3 · Negotiation</span>
-        <h3 data-i18n="wf.s3.h">Open negotiation, tracked</h3>
-        <p><span data-i18n="wf.s3.p">The 30-business-day open negotiation window runs from the initial payment or denial, with the deadline always visible and a breach flagged the day it happens.</span> <span class="cite">45 CFR 149.510(b)(1)</span></p>
-      </div>
-      <div class="card">
-        <span class="step" data-i18n="wf.s4.k">Step 4 · Packet</span>
-        <h3 data-i18n="wf.s4.h">Packet assembly</h3>
-        <p data-i18n="wf.s4.p">The filing packet is assembled as an evidence document with a hash-verified manifest — what was handed off can be proven later, byte for byte.</p>
-      </div>
-      <div class="card">
-        <span class="step" data-i18n="wf.s5.k">Step 5 · Handoff</span>
-        <h3 data-i18n="wf.s5.h">Certified-filer handoff</h3>
-        <p data-i18n="wf.s5.p">ARBEXEC prepares; a certified IDR entity files. The handoff is a first-class, tracked step — not an email attachment and a hope.</p>
-      </div>
-      <div class="card">
-        <span class="step" data-i18n="wf.s6.k">Step 6 · Outcome</span>
-        <h3 data-i18n="wf.s6.h">Outcome &amp; payment tracking</h3>
-        <p data-i18n="wf.s6.p">Decisions, payment deadlines, and enforcement flags are tracked to closure. A breached deadline surfaces — it never silently rolls forward.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="wrap section" id="capture">
-  <p class="eyebrow" data-i18n="cap.eyebrow">Capture</p>
-  <h2 data-i18n="cap.h2">The hunting layer: find every dispute you are owed.</h2>
-  <p class="lede" data-i18n="cap.lede">Screening what you are handed is only half the work. The capture layer sweeps your remittances themselves — whole files at a time — and surfaces the disputes manual review walks past.</p>
+<section class="wrap section" id="explore">
+  <p class="eyebrow" data-i18n="home.eyebrow">Explore</p>
+  <h2 data-i18n="home.h2">Every topic, its own page.</h2>
+  <p class="lede" data-i18n="home.lede">Short pages, no repetition: each fact lives on one page, and the others link to it.</p>
   <div class="grid cols-3">
-    <div class="card">
-      <h3 data-i18n="cap.c1.h">Cohort sweep</h3>
-      <p data-i18n="cap.c1.p">Drop in a whole 835 remittance file — or a month of them. Every claim in the batch is screened through the same cited eligibility engine, and every captured dispute lands on the cohort board with its route: federal IDR, state process, or excluded, with the reason recorded.</p>
-    </div>
-    <div class="card">
-      <h3 data-i18n="cap.c2.h">Underpayment detection</h3>
-      <p data-i18n="cap.c2.p">Paid below the payer's own stated QPA, paid at zero, or paid at a fraction of the billed amount — each pattern is flagged as a dispute candidate, with the arithmetic shown on the signal.</p>
-    </div>
-    <div class="card">
-      <h3 data-i18n="cap.c3.h">Downcoding &amp; bundling</h3>
-      <p data-i18n="cap.c3.p">When a payer quietly re-codes a line to a lower-paying code, or folds a service into another line's payment, the remittance itself says so. ARBEXEC reads those signals line by line and flags them as disputes in their own right.</p>
-    </div>
-    <div class="card">
-      <h3 data-i18n="cap.c4.h">Denial-code classification</h3>
-      <p data-i18n="cap.c4.p">Every adjustment and remark code (CARC/RARC) on the remittance is classified — payment-dispute candidate, bundling candidate, clinical denial, administrative — with the reason written down. A code the system does not know is never guessed at; it goes to review.</p>
-    </div>
-    <div class="card">
-      <h3 data-i18n="cap.c5.h">Deadline radar</h3>
-      <p data-i18n="cap.c5.p">Every open case is aged against its windows — negotiation ending, initiation deadline, filer acknowledgment, payment window — and ordered by urgency, including cases still in intake that no board shows yet. Nothing is found after its window has closed.</p>
-    </div>
-    <div class="card">
-      <h3 data-i18n="cap.c6.h">A wider net, honestly drawn</h3>
-      <p><span data-i18n="cap.c6.p">Air ambulance disputes screen as the federal category they are. Ground ambulance and fully-insured disputes in specified-state-law states are routed to the state process and captured — not discarded. Workers' compensation, personal injury, Medicare, and Medicaid stay excluded under every configuration.</span> <span class="cite">45 CFR 149.510(a)(1)</span></p>
-    </div>
+    <a class="card link-card" href="workflow.html"><h3 data-i18n="home.c1.h">Workflow</h3><p data-i18n="home.c1.p">The six stages, from intake to outcome.</p></a>
+    <a class="card link-card" href="capture.html"><h3 data-i18n="home.c2.h">Capture</h3><p data-i18n="home.c2.p">The layer that sweeps remittances for missed disputes.</p></a>
+    <a class="card link-card" href="engines.html"><h3 data-i18n="home.c3.h">Engines</h3><p data-i18n="home.c3.p">The named engines behind every verdict.</p></a>
+    <a class="card link-card" href="why.html"><h3 data-i18n="home.c4.h">Why ARBEXEC</h3><p data-i18n="home.c4.p">Built against the predictable failures of preparation.</p></a>
+    <a class="card link-card" href="pilot.html"><h3 data-i18n="home.c5.h">Pilot</h3><p data-i18n="home.c5.p">Honest pilot status, and the team behind it.</p></a>
+    <a class="card link-card" href="rules.html"><h3 data-i18n="home.c6.h">The rulebook</h3><p data-i18n="home.c6.p">The federal rules behind every verdict, cited.</p></a>
+    <a class="card link-card" href="for-providers.html"><h3 data-i18n="home.c7.h">For providers</h3><p data-i18n="home.c7.p">Who ARBEXEC is built for.</p></a>
+    <a class="card link-card" href="demo.html"><h3 data-i18n="home.c8.h">Demo</h3><p data-i18n="home.c8.p">One IEC CNDA opens the guided walkthrough.</p></a>
   </div>
 </section>
-
-<section class="wrap section" id="why">
-  <p class="eyebrow" data-i18n="why.eyebrow">Why ARBEXEC</p>
-  <h2 data-i18n="why.h2">Why this works</h2>
-  <p class="lede" data-i18n="why.lede">IDR preparation fails in predictable places: cases get cherry-picked, deadlines slip quietly, figures get guessed. ARBEXEC is built against exactly those failures.</p>
-  <div class="grid cols-2">
-    <div class="card">
-      <h3 data-i18n="why.c1.h">No cherry-picking</h3>
-      <p data-i18n="why.c1.p">Every claim that comes in is screened, and every eligible case moves forward. The engine does not pick winners — the rules decide, and the verdict is written down with its citation.</p>
-    </div>
-    <div class="card">
-      <h3 data-i18n="why.c2.h">Cited, not guessed</h3>
-      <p data-i18n="why.c2.p">Each eligibility verdict carries its rule ID and its CFR citation. Billed, paid, and qualifying payment amounts come from your remittances — a figure that is absent is flagged for review, never invented.</p>
-    </div>
-    <div class="card">
-      <h3 data-i18n="why.c3.h">Deadlines are load-bearing</h3>
-      <p data-i18n="why.c3.p">A federal-holiday-aware business-day calendar drives every window — open negotiation, IDR initiation, cooling-off. Breached and near-deadline cases surface first, breached first.</p>
-    </div>
-    <div class="card">
-      <h3 data-i18n="why.c4.h">Your data stays behind the gate</h3>
-      <p data-i18n="why.c4.p">Case data is held in IEC's dedicated, access-gated database — never on a public site, never in a shared pool. Document scanning and OCR run locally, and no third-party scanning service ever touches a claim. The application itself is access-gated — unique individual accounts, role-based permissions, passwords stored only as hashes, and TLS on every connection.</p>
-    </div>
-  </div>
-  <div class="wide-strip">
-    <h3 data-i18n="why.strip.h">Human-verified figures</h3>
-    <p data-i18n="why.strip.p">Extraction proposes; people dispose. Billed, paid, and qualifying payment amounts are verified by a human reviewer before any packet is finalized — the machine never gets the last word on a number that goes to a filer.</p>
-  </div>
-</section>
-
-<section class="wrap section" id="pilot">
-  <p class="eyebrow" data-i18n="pilot.eyebrow">Pilot</p>
-  <h2 data-i18n="pilot.h2">In pilot. Built for proof.</h2>
-  <p class="lede" data-i18n="pilot.p">ARBEXEC is in pilot with provider organizations. The full pipeline — intake, eligibility, open negotiation, packet, handoff, outcome tracking — plus the capture layer is built and tested end to end. Manual upload works from day one; the FHIR connection to your EHR is enabled per organization during onboarding, completed through your EHR vendor's registration process.</p>
-  <div class="cta-row">
-    <a class="btn btn-primary" href="#contact" data-i18n="pilot.cta">Ask about the pilot</a>
-  </div>
-</section>
-
-<section class="wrap section" id="founder">
-  <p class="eyebrow" data-i18n="founder.eyebrow">IEC</p>
-  <h2 data-i18n="founder.h2">The team behind ARBEXEC.</h2>
-  <p class="lede" data-i18n="founder.p">ARBEXEC is built by International Empire Consultants, Inc. (IEC) — the team behind MEDEXEC and CURAVIA. IEC builds operating systems for healthcare work that has to be right: cited, auditable, and human-checked.</p>
-  <div class="cta-row">
-    <a class="btn btn-ghost" href="https://iecincglobal.com" data-i18n="founder.cta">Visit IEC</a>
-  </div>
-</section>
-
-<section class="wrap section faq" id="faq">
-  <p class="eyebrow" data-i18n="faq.eyebrow">FAQ</p>
-  <h2 data-i18n="faq.h2">Clear answers about ARBEXEC.</h2>
-  <details>
-    <summary data-i18n="faq.q1">Does ARBEXEC file our cases?</summary>
-    <p data-i18n="faq.a1">No. ARBEXEC prepares filing-ready packets and tracks each case end to end; the filing itself is performed by a certified IDR entity. That separation is by design — the preparer and the filer are different parties.</p>
-  </details>
-  <details>
-    <summary data-i18n="faq.q2">Which disputes does the federal IDR process cover?</summary>
-    <p data-i18n="faq.a2">Out-of-network emergency services, non-emergency services by an out-of-network provider at an in-network facility, and air ambulance services, under 45 CFR 149.510. Where a specified state law applies, the state process governs instead — the ARBEXEC screen checks that first, and routes ground-ambulance and fully-insured state-law disputes to the state process rather than discarding them.</p>
-  </details>
-  <details>
-    <summary data-i18n="faq.q3">Do all of our cases get screened, or only the strong ones?</summary>
-    <p data-i18n="faq.a3">All of them. ARBEXEC screens every claim it takes in and moves every eligible case forward. Cases are never cherry-picked, and a case that needs review is flagged with the reason — never quietly dropped.</p>
-  </details>
-  <details>
-    <summary data-i18n="faq.q4">Where does our claims data go?</summary>
-    <p data-i18n="faq.a4">Nowhere it shouldn't. Case data is held in IEC's dedicated, access-gated database; document scanning and OCR run locally, and no third-party scanning service is used. The ARBEXEC operator system sits behind an access gate — it is never a public site.</p>
-  </details>
-  <details>
-    <summary data-i18n="faq.q5">How do we see ARBEXEC?</summary>
-    <p data-i18n="faq.a5">Sign the IEC CNDA — one agreement covers every IEC product — and IEC arranges a guided walkthrough. There is no public demo and no demo login.</p>
-  </details>
-</section>
-
-<section class="wrap section" id="nda">
-  <div class="nda-panel">
-    <h2 data-i18n="nda.h2">IEC signs one universal NDA.</h2>
-    <p data-i18n="nda.p">One IEC CNDA covers every IEC product, ARBEXEC included. Review it, sign it, and IEC will arrange your guided walkthrough of ARBEXEC and a pilot conversation for your organization.</p>
-    <div class="cta-row">
-      <a class="btn btn-primary" href="https://iecincglobal.com/cnda.html?origin=arbexec" data-i18n="nda.btn">Review and sign the IEC CNDA</a>
-    </div>
-    <p><span data-i18n="nda.alt">Questions first?</span> <a class="alt" href="#contact" data-i18n="nda.alt.link">Contact IEC</a></p>
-  </div>
-</section>
-
-<section class="wrap section" id="contact">
-  <p class="eyebrow" data-i18n="contact.eyebrow">Contact</p>
-  <h2 data-i18n="contact.h2">Talk to IEC.</h2>
-  <p class="lede" data-i18n="contact.lede">ARBEXEC is offered to hospitals and provider practices. Tell us your dispute volume and the systems your claims live in, and we will come back with next steps.</p>
-  <div class="contact-grid">
-    <div class="card">
-      <h3 data-i18n="contact.email.h">Email</h3>
-      <p><a href="mailto:info@iecincglobal.com">info@iecincglobal.com</a></p>
-    </div>
-    <div class="card">
-      <h3 data-i18n="contact.phone.h">Phone</h3>
-      <p><a href="tel:+18578671767">(857) 867-1767</a></p>
-    </div>
-    <div class="card">
-      <h3 data-i18n="contact.web.h">IEC</h3>
-      <p><a href="https://iecincglobal.com/contact.html" data-i18n="contact.web.link">IEC contact page</a></p>
-    </div>
-  </div>
-</section>
-
 </main>
 
 <footer class="footer">
   <div class="inner">
     <img src="assets/logo.webp" alt="ARBEXEC">
-    <p data-i18n="footer.tag">ARBEXEC prepares federal IDR cases under the No Surprises Act. Filing is performed by a certified IDR entity.</p>
     <p data-i18n="footer.rights">© 2026 International Empire Consultants, Inc. ARBEXEC is an IEC, Inc. product.</p>
     <div class="links">
-      <a href="index.html" data-i18n="footer.home">Home</a>
+      <a href="index.html" data-i18n="nav.home">Home</a>
+      <a href="workflow.html" data-i18n="nav.workflow">Workflow</a>
+      <a href="capture.html" data-i18n="nav.capture">Capture</a>
+      <a href="engines.html" data-i18n="nav.engines">Engines</a>
+      <a href="why.html" data-i18n="nav.why">Why ARBEXEC</a>
+      <a href="pilot.html" data-i18n="nav.pilot">Pilot</a>
       <a href="rules.html" data-i18n="nav.rules">The rulebook</a>
       <a href="for-providers.html" data-i18n="nav.providers">For providers</a>
+      <a href="demo.html" data-i18n="nav.demo">Demo</a>
+      <a href="contact.html" data-i18n="nav.contact">Contact</a>
       <a href="https://app.arbexec.com/portal/signin" data-i18n="nav.signin">Sign In</a>
       <a href="https://iecincglobal.com">IEC</a>
       <a href="https://getmedexec.com">MEDEXEC</a>
@@ -288,112 +135,51 @@
 window.PAGE_I18N = {
   es: {
     "title": "ARBEXEC — El motor de paquetes IDR de la Ley Sin Sorpresas",
-    "hero.kicker": "La plataforma de preparación de casos para el IDR federal",
-    "hero.h1": "De la remesa a la resolución.",
-    "hero.expansion": "ARBEXEC — el motor de paquetes para la Resolución Independiente de Disputas (IDR) bajo la Ley Sin Sorpresas (45 CFR 149.510).",
-    "hero.sub": "ARBEXEC prepara casos federales de IDR para hospitales y prácticas con disputas de pago fuera de la red: recibe sus reclamaciones, examina cada una contra las reglas federales, arma el paquete de presentación y lo entrega a una entidad IDR certificada para su presentación.",
     "chip.1": "Cada caso elegible — sin selección de favoritos",
     "chip.2": "Cada veredicto cita su regla",
     "chip.3": "Sus datos permanecen tras una puerta de acceso",
-    "panel.t": "Vista del caso",
-    "panel.badge": "Ilustrativo",
-    "panel.intake": "Admisión",
-    "panel.intake.v": "Extracción FHIR · importación 837/835 · carga manual · PDF y escaneos",
-    "panel.elig": "Elegibilidad",
-    "panel.elig.v": "ELEGIBLE",
-    "panel.elig.r": "— Regla R4, disputa de red",
-    "panel.neg": "Negociación abierta",
-    "panel.neg.v": "Día 12 de 30 días hábiles",
-    "panel.packet": "Paquete",
-    "panel.packet.v": "Paquete de evidencia armado · manifiesto verificado por hash",
-    "panel.handoff": "Entrega",
-    "panel.handoff.v": "Con la entidad IDR certificada — la presentación es suya",
-    "panel.outcome": "Resultado",
-    "panel.outcome.v": "Seguimiento desde la decisión hasta el pago",
-    "panel.caption": "Vista de caso ilustrativa con datos sintéticos. En este sitio no aparece ninguna reclamación real.",
+    "hero.expansion": "ARBEXEC — el motor de paquetes para la Resolución Independiente de Disputas (IDR) bajo la Ley Sin Sorpresas (45 CFR 149.510).",
+    "hero.h1": "De la remesa a la resolución.",
+    "hero.honest": "IEC prepara y califica. IEC no presenta.",
+    "hero.kicker": "La plataforma de preparación de casos para el IDR federal",
+    "hero.sub": "ARBEXEC prepara casos federales de IDR para hospitales y prácticas con disputas de pago fuera de la red: recibe sus reclamaciones, examina cada una contra las reglas federales, arma el paquete de presentación y lo entrega a una entidad IDR certificada para su presentación.",
+    "home.c1.h": "Flujo de trabajo",
+    "home.c1.p": "Las seis etapas, de la admisión al resultado.",
+    "home.c2.h": "Captura",
+    "home.c2.p": "La capa que barre las remesas en busca de disputas perdidas.",
+    "home.c3.h": "Motores",
+    "home.c3.p": "Los motores con nombre detrás de cada veredicto.",
+    "home.c4.h": "Por qué ARBEXEC",
+    "home.c4.p": "Construido contra los fallos predecibles de la preparación.",
+    "home.c5.h": "Piloto",
+    "home.c5.p": "Estado honesto del piloto y el equipo detrás.",
+    "home.c6.h": "El reglamento",
+    "home.c6.p": "Las reglas federales detrás de cada veredicto, citadas.",
+    "home.c7.h": "Para proveedores",
+    "home.c7.p": "Para quién está construido ARBEXEC.",
+    "home.c8.h": "Demostración",
+    "home.c8.p": "Un solo CNDA de IEC abre la visita guiada.",
+    "home.eyebrow": "Explorar",
+    "home.h2": "Cada tema, su propia página.",
+    "home.lede": "Páginas cortas, sin repeticiones: cada hecho vive en una sola página y las demás enlazan a ella.",
     "ov.h2": "La mayoría de las disputas elegibles nunca se presentan.",
     "ov.p": "Los plazos federales son cortos, el papeleo es exacto y preparar un caso a mano es lento — así que las disputas elegibles fuera de la red se omiten, y el dinero que la Ley Sin Sorpresas ya contempla se queda sobre la mesa. ARBEXEC cierra esa brecha: la preparación es el producto.",
-    "wf.eyebrow": "Flujo de trabajo",
-    "wf.h2": "Del caos de las remesas a un paquete listo para presentar.",
-    "wf.lede": "Seis etapas, una sola línea. Cada caso avanza por el mismo camino protegido — y solo puede avanzar cuando la etapa anterior está completa.",
-    "wf.s1.k": "Etapa 1 · Admisión",
-    "wf.s1.h": "Conectado, o cargado",
-    "wf.s1.p": "Dos vías de entrada. Conecte su EHR: ARBEXEC extrae el contexto de paciente, encuentro, cobertura, reclamación y pago vía FHIR R4 con autorización SMART, y contrasta cada reclamación contra él. O cargue manualmente — archivos 837 y 835, CSV, remesas en PDF y papel escaneado, leídos por OCR local y alimentados a la misma línea protegida.",
-    "wf.s2.k": "Etapa 2 · Elegibilidad",
-    "wf.s2.h": "Un examen citado, cada reclamación",
-    "wf.s2.p": "Cada reclamación se examina a través de once bloques de reglas. Cada veredicto — elegible, no elegible o necesita revisión — lleva la regla y la cita que lo respalda. Un monto de pago calificado ausente se marca para revisión, nunca se estima. La compensación laboral, las lesiones personales, Medicare y Medicaid nunca entran en la línea.",
-    "wf.s3.k": "Etapa 3 · Negociación",
-    "wf.s3.h": "Negociación abierta, con seguimiento",
-    "wf.s3.p": "El período de negociación abierta de 30 días hábiles corre desde el pago inicial o la denegación, con el plazo siempre visible y el incumplimiento marcado el mismo día en que ocurre.",
-    "wf.s4.k": "Etapa 4 · Paquete",
-    "wf.s4.h": "Armado del paquete",
-    "wf.s4.p": "El paquete de presentación se arma como un documento de evidencia con un manifiesto verificado por hash — lo entregado puede probarse después, byte por byte.",
-    "wf.s5.k": "Etapa 5 · Entrega",
-    "wf.s5.h": "Entrega a la entidad certificada",
-    "wf.s5.p": "ARBEXEC prepara; una entidad IDR certificada presenta. La entrega es una etapa de primera clase, con seguimiento — no un adjunto de correo y una esperanza.",
-    "wf.s6.k": "Etapa 6 · Resultado",
-    "wf.s6.h": "Seguimiento de resultado y pago",
-    "wf.s6.p": "Las decisiones, los plazos de pago y las alertas de ejecución se siguen hasta el cierre. Un plazo incumplido sale a la superficie — nunca avanza en silencio.",
-    "cap.eyebrow": "Captura",
-    "cap.h2": "La capa de caza: encuentre cada disputa que le deben.",
-    "cap.lede": "Examinar lo que le entregan es solo la mitad del trabajo. La capa de captura barre sus propias remesas — archivos completos a la vez — y saca a la superficie las disputas que la revisión manual pasa por alto.",
-    "cap.c1.h": "Barrido de cohorte",
-    "cap.c1.p": "Deje un archivo completo de remesas 835 — o un mes de ellos. Cada reclamación del lote se examina con el mismo motor de elegibilidad citado, y cada disputa capturada llega al tablero de cohorte con su ruta: IDR federal, proceso estatal o excluida, con el motivo registrado.",
-    "cap.c2.h": "Detección de pago insuficiente",
-    "cap.c2.p": "Pagado por debajo del QPA que el propio pagador declaró, pagado en cero, o pagado a una fracción del monto facturado — cada patrón se marca como candidato a disputa, con la aritmética mostrada en la señal.",
-    "cap.c3.h": "Recodificación y agrupación",
-    "cap.c3.p": "Cuando un pagador recodifica en silencio una línea a un código de menor pago, o pliega un servicio en el pago de otra línea, la propia remesa lo dice. ARBEXEC lee esas señales línea por línea y las marca como disputas por derecho propio.",
-    "cap.c4.h": "Clasificación de códigos de denegación",
-    "cap.c4.p": "Cada código de ajuste y observación (CARC/RARC) de la remesa se clasifica — candidato a disputa de pago, candidato a agrupación, denegación clínica, administrativo — con el motivo por escrito. Un código que el sistema no conoce nunca se adivina; va a revisión.",
-    "cap.c5.h": "Radar de plazos",
-    "cap.c5.p": "Cada caso abierto se envejece contra sus ventanas — fin de la negociación, plazo de inicio, acuse de la entidad presentadora, ventana de pago — y se ordena por urgencia, incluidos los casos aún en admisión que ningún tablero muestra todavía. Nada se encuentra después de que su ventana se cerró.",
-    "cap.c6.h": "Una red más amplia, trazada con honestidad",
-    "cap.c6.p": "Las disputas de ambulancia aérea se examinan como la categoría federal que son. La ambulancia terrestre y las disputas de planes totalmente asegurados en estados con ley estatal especificada se enrutan al proceso estatal y se capturan — no se descartan. La compensación laboral, las lesiones personales, Medicare y Medicaid permanecen excluidos bajo toda configuración.",
-    "why.eyebrow": "Por qué ARBEXEC",
-    "why.h2": "Por qué funciona",
-    "why.lede": "La preparación de IDR falla en lugares predecibles: se escogen los casos fáciles, los plazos se escapan en silencio, las cifras se adivinan. ARBEXEC está construido contra exactamente esos fallos.",
-    "why.c1.h": "Sin selección de favoritos",
-    "why.c1.p": "Cada reclamación que entra se examina, y cada caso elegible avanza. El motor no escoge ganadores — las reglas deciden, y el veredicto queda escrito con su cita.",
-    "why.c2.h": "Citado, no adivinado",
-    "why.c2.p": "Cada veredicto de elegibilidad lleva su ID de regla y su cita del CFR. Los montos facturados, pagados y de pago calificado salen de sus remesas — una cifra ausente se marca para revisión, nunca se inventa.",
-    "why.c3.h": "Los plazos son estructurales",
-    "why.c3.p": "Un calendario de días hábiles con feriados federales gobierna cada ventana — negociación abierta, inicio del IDR, período de enfriamiento. Los casos incumplidos y próximos al plazo aparecen primero, los incumplidos antes que todos.",
-    "why.c4.h": "Sus datos permanecen tras la puerta de acceso",
-    "why.c4.p": "Los datos de caso se guardan en la base de datos dedicada de IEC, protegida por acceso — nunca en un sitio público, nunca en un repositorio compartido. El escaneo de documentos y el OCR corren localmente, y ningún servicio de escaneo de terceros toca jamás una reclamación. La aplicación misma está protegida por acceso — cuentas individuales únicas, permisos por rol, contraseñas guardadas solo como hashes, y TLS en cada conexión.",
-    "why.strip.h": "Cifras verificadas por personas",
-    "why.strip.p": "La extracción propone; las personas disponen. Los montos facturados, pagados y de pago calificado los verifica un revisor humano antes de finalizar cualquier paquete — la máquina nunca tiene la última palabra sobre un número que va a una entidad presentadora.",
-    "pilot.eyebrow": "Piloto",
-    "pilot.h2": "En piloto. Construido para probar.",
-    "pilot.p": "ARBEXEC está en piloto con organizaciones proveedoras. La línea completa — admisión, elegibilidad, negociación abierta, paquete, entrega, seguimiento de resultados — más la capa de captura está construida y probada de extremo a extremo. La carga manual funciona desde el primer día; la conexión FHIR con su EHR se habilita por organización durante la incorporación, completada a través del proceso de registro de su proveedor de EHR.",
-    "pilot.cta": "Preguntar por el piloto",
-    "founder.eyebrow": "IEC",
-    "founder.h2": "El equipo detrás de ARBEXEC.",
-    "founder.p": "ARBEXEC lo construye International Empire Consultants, Inc. (IEC) — el mismo equipo de MEDEXEC y CURAVIA. IEC construye sistemas operativos para el trabajo de salud que tiene que salir bien: citado, auditable y revisado por personas.",
-    "founder.cta": "Visitar IEC",
-    "faq.eyebrow": "Preguntas frecuentes",
-    "faq.h2": "Respuestas claras sobre ARBEXEC.",
-    "faq.q1": "¿ARBEXEC presenta nuestros casos?",
-    "faq.a1": "No. ARBEXEC prepara paquetes listos para presentar y sigue cada caso de extremo a extremo; la presentación la realiza una entidad IDR certificada. Esa separación es por diseño — quien prepara y quien presenta son partes distintas.",
-    "faq.q2": "¿Qué disputas cubre el proceso federal de IDR?",
-    "faq.a2": "Servicios de emergencia fuera de la red, servicios no urgentes de un proveedor fuera de la red en un centro dentro de la red, y servicios de ambulancia aérea, bajo 45 CFR 149.510. Cuando aplica una ley estatal especificada, rige el proceso estatal — el examen de ARBEXEC verifica eso primero, y enruta las disputas de ambulancia terrestre y de ley estatal de planes totalmente asegurados al proceso estatal en lugar de descartarlas.",
-    "faq.q3": "¿Se examinan todos nuestros casos, o solo los fuertes?",
-    "faq.a3": "Todos. ARBEXEC examina cada reclamación que recibe y hace avanzar cada caso elegible. Nunca se escogen favoritos, y un caso que necesita revisión se marca con el motivo — nunca se descarta en silencio.",
-    "faq.q4": "¿A dónde van los datos de nuestras reclamaciones?",
-    "faq.a4": "A ningún lugar indebido. Los datos de caso se guardan en la base de datos dedicada de IEC, protegida por acceso; el escaneo de documentos y el OCR corren localmente, y no se usa ningún servicio de escaneo de terceros. El sistema operador de ARBEXEC está detrás de una puerta de acceso — nunca es un sitio público.",
-    "faq.q5": "¿Cómo podemos ver ARBEXEC?",
-    "faq.a5": "Firme el CNDA de IEC — un solo acuerdo cubre todos los productos de IEC — e IEC organiza una visita guiada. No hay demostración pública ni acceso de demostración.",
-    "nda.h2": "IEC firma un solo NDA universal.",
-    "nda.p": "Un solo CNDA de IEC cubre todos los productos de IEC, ARBEXEC incluido. Revíselo, fírmelo, e IEC organizará su visita guiada a ARBEXEC y una conversación de piloto para su organización.",
-    "nda.btn": "Revisar y firmar el CNDA de IEC",
-    "nda.alt": "¿Preguntas primero?",
-    "nda.alt.link": "Contactar a IEC",
-    "contact.eyebrow": "Contacto",
-    "contact.h2": "Hable con IEC.",
-    "contact.lede": "ARBEXEC se ofrece a hospitales y prácticas proveedoras. Cuéntenos su volumen de disputas y los sistemas donde viven sus reclamaciones, y volveremos con los próximos pasos.",
-    "contact.email.h": "Correo",
-    "contact.phone.h": "Teléfono",
-    "contact.web.h": "IEC",
-    "contact.web.link": "Página de contacto de IEC"
+    "panel.badge": "Ilustrativo",
+    "panel.caption": "Vista de caso ilustrativa con datos sintéticos. En este sitio no aparece ninguna reclamación real.",
+    "panel.elig": "Elegibilidad",
+    "panel.elig.r": "— Regla R4, disputa de red",
+    "panel.elig.v": "ELEGIBLE",
+    "panel.handoff": "Entrega",
+    "panel.handoff.v": "Con la entidad IDR certificada — la presentación es suya",
+    "panel.intake": "Admisión",
+    "panel.intake.v": "Extracción FHIR · importación 837/835 · carga manual · PDF y escaneos",
+    "panel.neg": "Negociación abierta",
+    "panel.neg.v": "Día 12 de 30 días hábiles",
+    "panel.outcome": "Resultado",
+    "panel.outcome.v": "Seguimiento desde la decisión hasta el pago",
+    "panel.packet": "Paquete",
+    "panel.packet.v": "Paquete de evidencia armado · manifiesto verificado por hash",
+    "panel.t": "Vista del caso"
   }
 };
 </script>

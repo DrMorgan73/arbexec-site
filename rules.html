@@ -4,25 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ARBEXEC — The Rulebook Behind Every Verdict</title>
-<meta name="description" content="The federal IDR rules ARBEXEC applies to every claim, in plain language, each with its citation in 45 CFR 149.510: scope, state law, open negotiation, the filing window, cooling-off, and batching.">
+<meta name="description" content="The federal IDR rules ARBEXEC applies to every claim, in plain language, each with its citation in 45 CFR 149.510.">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
 
-<div class="pilot-strip" data-i18n="strip"><strong>In pilot.</strong> ARBEXEC is onboarding a small number of provider organizations now.</div>
-
-<nav class="nav" aria-label="Page sections">
+<nav class="nav" aria-label="ARBEXEC pages">
   <a class="nav-brand" href="index.html" aria-label="ARBEXEC home"><img src="assets/logo.webp" alt="ARBEXEC"></a>
   <div class="nav-links">
-    <a href="index.html#workflow" data-i18n="nav.workflow">Workflow</a>
-    <a href="index.html#why" data-i18n="nav.why">Why ARBEXEC</a>
-    <a href="index.html#pilot" data-i18n="nav.pilot">Pilot</a>
+    <a href="index.html" data-i18n="nav.home">Home</a>
+    <a href="workflow.html" data-i18n="nav.workflow">Workflow</a>
+    <a href="capture.html" data-i18n="nav.capture">Capture</a>
+    <a href="engines.html" data-i18n="nav.engines">Engines</a>
+    <a href="why.html" data-i18n="nav.why">Why ARBEXEC</a>
+    <a href="pilot.html" data-i18n="nav.pilot">Pilot</a>
     <a href="rules.html" data-i18n="nav.rules">The rulebook</a>
     <a href="for-providers.html" data-i18n="nav.providers">For providers</a>
-    <a href="index.html#nda" data-i18n="nav.demo">Demo</a>
-    <a href="index.html#contact" data-i18n="nav.contact">Contact</a>
+    <a href="demo.html" data-i18n="nav.demo">Demo</a>
+    <a href="contact.html" data-i18n="nav.contact">Contact</a>
     <a class="nav-signin" href="https://app.arbexec.com/portal/signin" data-i18n="nav.signin">Sign In</a>
     <span class="lang-toggle" role="group" aria-label="Language">
       <button type="button" data-lang="en" aria-pressed="true">EN</button>
@@ -78,7 +79,7 @@
   </div>
 
   <div class="cta-row" style="margin-top:2.2rem">
-    <a class="btn btn-primary" href="index.html#nda" data-i18n="cta.demo">Request a demonstration</a>
+    <a class="btn btn-primary" href="demo.html" data-i18n="cta.demo">Request a demonstration</a>
     <a class="btn btn-ghost" href="for-providers.html" data-i18n="nav.providers">For providers</a>
   </div>
 </section>
@@ -87,12 +88,18 @@
 <footer class="footer">
   <div class="inner">
     <img src="assets/logo.webp" alt="ARBEXEC">
-    <p data-i18n="footer.tag">ARBEXEC prepares federal IDR cases under the No Surprises Act. Filing is performed by a certified IDR entity.</p>
     <p data-i18n="footer.rights">© 2026 International Empire Consultants, Inc. ARBEXEC is an IEC, Inc. product.</p>
     <div class="links">
-      <a href="index.html" data-i18n="footer.home">Home</a>
+      <a href="index.html" data-i18n="nav.home">Home</a>
+      <a href="workflow.html" data-i18n="nav.workflow">Workflow</a>
+      <a href="capture.html" data-i18n="nav.capture">Capture</a>
+      <a href="engines.html" data-i18n="nav.engines">Engines</a>
+      <a href="why.html" data-i18n="nav.why">Why ARBEXEC</a>
+      <a href="pilot.html" data-i18n="nav.pilot">Pilot</a>
       <a href="rules.html" data-i18n="nav.rules">The rulebook</a>
       <a href="for-providers.html" data-i18n="nav.providers">For providers</a>
+      <a href="demo.html" data-i18n="nav.demo">Demo</a>
+      <a href="contact.html" data-i18n="nav.contact">Contact</a>
       <a href="https://app.arbexec.com/portal/signin" data-i18n="nav.signin">Sign In</a>
       <a href="https://iecincglobal.com">IEC</a>
       <a href="https://getmedexec.com">MEDEXEC</a>
@@ -105,9 +112,6 @@
 window.PAGE_I18N = {
   es: {
     "title": "ARBEXEC — El reglamento detrás de cada veredicto",
-    "r.eyebrow": "El reglamento",
-    "r.h2": "La elegibilidad es una derivación, no una opinión.",
-    "r.lede": "Cada veredicto de ARBEXEC — ELEGIBLE, NO ELEGIBLE o NECESITA REVISIÓN — se deriva regla por regla de la regulación federal de IDR, y la derivación se muestra con el veredicto. Estas son las reglas que aplica el motor, en lenguaje claro.",
     "r.c1.h": "Alcance del proceso federal",
     "r.c1.p": "El IDR federal cubre servicios de emergencia fuera de la red, servicios no urgentes de un proveedor fuera de la red en un centro dentro de la red, y servicios de ambulancia aérea. La ambulancia terrestre queda fuera de las categorías federales — cuando un proceso estatal la cubre, ARBEXEC enruta la disputa allí en lugar de descartarla.",
     "r.c2.h": "Cobertura a la que aplica",
@@ -124,6 +128,9 @@ window.PAGE_I18N = {
     "r.c7.p": "Después de una disputa decidida, aplica un período de enfriamiento de 90 días para las mismas partes y el mismo ítem o servicio. ARBEXEC marca los casos afectados para revisión en lugar de dejarlos presentarse contra una prohibición.",
     "r.c8.h": "Agrupación de ítems iguales o similares",
     "r.c8.p": "Los ítems o servicios calificados que son iguales o similares pueden agruparse en una sola disputa bajo las reglas federales de agrupación, cuando se cumplen las condiciones.",
+    "r.eyebrow": "El reglamento",
+    "r.h2": "La elegibilidad es una derivación, no una opinión.",
+    "r.lede": "Cada veredicto de ARBEXEC — ELEGIBLE, NO ELEGIBLE o NECESITA REVISIÓN — se deriva regla por regla de la regulación federal de IDR, y la derivación se muestra con el veredicto. Estas son las reglas que aplica el motor, en lenguaje claro.",
     "r.strip.h": "Sin estimaciones, nunca",
     "r.strip.p": "El monto de pago calificado (QPA) sale de la remesa del plan. Cuando está ausente, el veredicto es NECESITA REVISIÓN — ARBEXEC nunca estima un QPA, y nunca deja que una cifra adivinada entre en un paquete."
   }
