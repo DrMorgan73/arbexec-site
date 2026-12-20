@@ -37,12 +37,12 @@
   <div class="inner">
     <p class="eyebrow" data-i18n="wf.eyebrow">Workflow</p>
     <h2 data-i18n="wf.h2">From remittance chaos to a filing-ready packet.</h2>
-    <p class="lede" data-i18n="wf.lede">Six stages, one pipeline. Every case moves through the same guarded path — and a case can only move forward when the stage before it is complete.</p>
+    <p class="lede" data-i18n="wf.lede">There are six stages. A case cannot move to the next one until the stage before it is finished, so nothing skips ahead half-ready.</p>
     <div class="grid cols-3">
       <div class="card">
         <span class="step" data-i18n="wf.s1.k">Step 1 · Intake</span>
         <h3 data-i18n="wf.s1.h">Connected, or uploaded</h3>
-        <p data-i18n="wf.s1.p">Two ways in. Connect your EHR: ARBEXEC pulls patient, encounter, coverage, claim, and payment context over FHIR R4 with SMART authorization, and cross-checks every claim against it. Or upload manually — 837 and 835 files, CSV, PDF remittances, and scanned paper, read by local OCR and fed into the same gated pipeline.</p>
+        <p data-i18n="wf.s1.p">You can connect your EHR, or you can upload files yourself. Connect the EHR and ARBEXEC pulls patient, encounter, coverage, claim, and payment context over FHIR R4 with SMART authorization, and cross-checks every claim against it. Or upload manually — 837 and 835 files, CSV, PDF remittances, and scanned paper, read by local OCR and fed into the same gated pipeline.</p>
       </div>
       <div class="card">
         <span class="step" data-i18n="wf.s2.k">Step 2 · Eligibility</span>
@@ -62,7 +62,7 @@
       <div class="card">
         <span class="step" data-i18n="wf.s5.k">Step 5 · Handoff</span>
         <h3 data-i18n="wf.s5.h">Certified-filer handoff</h3>
-        <p data-i18n="wf.s5.p">ARBEXEC prepares; a certified IDR entity files. The handoff is a first-class, tracked step — not an email attachment and a hope.</p>
+        <p data-i18n="wf.s5.p">ARBEXEC prepares the packet. A certified IDR entity files it. IEC does not file as an entity, and the handoff is tracked like any other stage, not left to an email attachment.</p>
       </div>
       <div class="card">
         <span class="step" data-i18n="wf.s6.k">Step 6 · Outcome</span>
@@ -122,7 +122,7 @@ window.PAGE_I18N = {
     "wf.s4.p": "El paquete de presentación se arma como un documento de evidencia con un manifiesto verificado por hash — lo entregado puede probarse después, byte por byte.",
     "wf.s5.h": "Entrega a la entidad certificada",
     "wf.s5.k": "Etapa 5 · Entrega",
-    "wf.s5.p": "ARBEXEC prepara; una entidad IDR certificada presenta. La entrega es una etapa de primera clase, con seguimiento — no un adjunto de correo y una esperanza.",
+    "wf.s5.p": "ARBEXEC prepara el paquete. Una entidad IDR certificada lo presenta. IEC no presenta como entidad. La entrega es una etapa de primera clase, con seguimiento — no un adjunto de correo y una esperanza.",
     "wf.s6.h": "Seguimiento de resultado y pago",
     "wf.s6.k": "Etapa 6 · Resultado",
     "wf.s6.p": "Las decisiones, los plazos de pago y las alertas de ejecución se siguen hasta el cierre. Un plazo incumplido sale a la superficie — nunca avanza en silencio."
