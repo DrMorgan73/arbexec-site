@@ -42,12 +42,12 @@
       <div class="card">
         <span class="step" data-i18n="wf.s1.k">Step 1 · Intake</span>
         <h3 data-i18n="wf.s1.h">Connected, or uploaded</h3>
-        <p data-i18n="wf.s1.p">You can connect your EHR, or you can upload files yourself. Connect the EHR and ARBEXEC pulls patient, encounter, coverage, claim, and payment context over FHIR R4 with SMART authorization, and cross-checks every claim against it. Or upload manually — 837 and 835 files, CSV, PDF remittances, and scanned paper, read by local OCR and fed into the same gated pipeline.</p>
+        <p data-i18n="wf.s1.p">There are two ways in. Connect your EHR and ARBEXEC pulls patient, encounter, coverage, claim, and payment context over FHIR R4 with SMART authorization, and cross-checks every claim against it. Or upload the files yourself — 837 and 835 files, CSV, PDF remittances, and scanned paper, read by local OCR and fed into the same gated pipeline.</p>
       </div>
       <div class="card">
         <span class="step" data-i18n="wf.s2.k">Step 2 · Eligibility</span>
         <h3 data-i18n="wf.s2.h">A cited screen, every claim</h3>
-        <p><span data-i18n="wf.s2.p">Every claim is screened through eleven rule blocks. Each verdict — eligible, ineligible, or needs review — carries the rule and the citation behind it. A missing qualifying payment amount is flagged for review, never estimated. Workers' compensation, personal injury, Medicare, and Medicaid never enter the pipeline.</span> <span class="cite">45 CFR 149.510</span></p>
+        <p><span data-i18n="wf.s2.p">All claims go through eleven rule blocks. The verdict — eligible, ineligible, or needs review — carries the rule and the citation behind it. A missing qualifying payment amount is flagged for review, never estimated. Workers' compensation, personal injury, Medicare, and Medicaid never enter the pipeline.</span> <span class="cite">45 CFR 149.510</span></p>
       </div>
       <div class="card">
         <span class="step" data-i18n="wf.s3.k">Step 3 · Negotiation</span>
@@ -62,7 +62,7 @@
       <div class="card">
         <span class="step" data-i18n="wf.s5.k">Step 5 · Handoff</span>
         <h3 data-i18n="wf.s5.h">Certified-filer handoff</h3>
-        <p data-i18n="wf.s5.p">ARBEXEC prepares the packet. A certified IDR entity files it. IEC does not file as an entity, and the handoff is tracked like any other stage, not left to an email attachment.</p>
+        <p data-i18n="wf.s5.p">Preparation is ARBEXEC’s part; filing belongs to a certified IDR entity, and IEC does not file as an entity. The handoff is tracked like any other stage rather than left to an email attachment.</p>
       </div>
       <div class="card">
         <span class="step" data-i18n="wf.s6.k">Step 6 · Outcome</span>
@@ -113,7 +113,7 @@ window.PAGE_I18N = {
     "wf.s1.p": "Dos vías de entrada. Conecte su EHR: ARBEXEC extrae el contexto de paciente, encuentro, cobertura, reclamación y pago vía FHIR R4 con autorización SMART, y contrasta cada reclamación contra él. O cargue manualmente — archivos 837 y 835, CSV, remesas en PDF y papel escaneado, leídos por OCR local y alimentados a la misma línea protegida.",
     "wf.s2.h": "Un examen citado, cada reclamación",
     "wf.s2.k": "Etapa 2 · Elegibilidad",
-    "wf.s2.p": "Cada reclamación se examina a través de once bloques de reglas. Cada veredicto — elegible, no elegible o necesita revisión — lleva la regla y la cita que lo respalda. Un monto de pago calificado ausente se marca para revisión, nunca se estima. La compensación laboral, las lesiones personales, Medicare y Medicaid nunca entran en la línea.",
+    "wf.s2.p": "Todas las reclamaciones pasan por once bloques de reglas. El veredicto — elegible, no elegible o necesita revisión — lleva la regla y la cita que lo respalda. Un monto de pago calificado ausente se marca para revisión, nunca se estima. La compensación laboral, las lesiones personales, Medicare y Medicaid nunca entran en la línea.",
     "wf.s3.h": "Negociación abierta, con seguimiento",
     "wf.s3.k": "Etapa 3 · Negociación",
     "wf.s3.p": "El período de negociación abierta de 30 días hábiles corre desde el pago inicial o la denegación, con el plazo siempre visible y el incumplimiento marcado el mismo día en que ocurre.",

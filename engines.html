@@ -36,14 +36,14 @@
 <section class="wrap section">
   <p class="eyebrow" data-i18n="eng.eyebrow">Engines</p>
   <h2 data-i18n="eng.h2">29 named engines. Five added December 12, 2026.</h2>
-  <p class="lede" data-i18n="eng.lede">We count only the engines that make a decision, detect something, or compute a figure. Login, storage, and connectors are infrastructure, so they are not in the number. The extraction ensemble votes with 7 member algorithms, counted inside its entry.</p>
+  <p class="lede" data-i18n="eng.lede">Only engines that decide, detect, or compute are counted. Login, storage, and connectors are infrastructure, so they are not in the number. The extraction ensemble votes with 7 member algorithms, counted inside its entry.</p>
   <h3 data-i18n="eng.five.h">The five added engines</h3>
   <div class="grid cols-2">
     <div class="card"><h3 data-i18n="eng.a13.h">QPA verification (A13)</h3><p data-i18n="eng.a13.p">The stated QPA is checked against the claim and against this payer's own QPA history for the same code. It does not recompute the payer's median contracted rate — that data is the payer's.</p></div>
-    <div class="card"><h3 data-i18n="eng.a14.h">Offer-amount optimization (A14)</h3><p data-i18n="eng.a14.p">Conservative, base, and aggressive scenarios anchored to CMS benchmark medians and our own determination history. It recommends; it never sets the offer. With insufficient data, it says so.</p></div>
+    <div class="card"><h3 data-i18n="eng.a14.h">Offer-amount optimization (A14)</h3><p data-i18n="eng.a14.p">Conservative, base, and aggressive scenarios anchored to CMS benchmark medians and our own determination history. The engine recommends an amount; it does not set the offer, and when the data is insufficient it says so.</p></div>
     <div class="card"><h3 data-i18n="eng.a15.h">Payer-behavior scoring (A15)</h3><p data-i18n="eng.a15.p">Per-payer win rate, settlement tendency, counter-offer behavior, time-to-pay, and unpaid-award rate — every rate with its denominator.</p></div>
-    <div class="card"><h3 data-i18n="eng.a16.h">Duplicate detection (A16)</h3><p data-i18n="eng.a16.p">Exact duplicates and scored near-duplicates at intake, every point named.</p></div>
-    <div class="card"><h3 data-i18n="eng.a17.h">Denial-pattern mining (A17)</h3><p data-i18n="eng.a17.p">CARC/RARC frequencies, dollars, and category mix per payer, with plain-language IDR implications.</p></div>
+    <div class="card"><h3 data-i18n="eng.a16.h">Duplicate detection (A16)</h3><p data-i18n="eng.a16.p">Exact duplicates are caught at intake, and near-duplicates are scored, with every point named.</p></div>
+    <div class="card"><h3 data-i18n="eng.a17.h">Denial-pattern mining (A17)</h3><p data-i18n="eng.a17.p">CARC/RARC frequencies, dollars, and category mix are reported per payer, with the IDR implications in plain language.</p></div>
   </div>
   <h3 data-i18n="eng.rest.h" style="margin-top:2.2rem">The original 24</h3>
   <ul class="engine-list">
@@ -74,7 +74,7 @@
   </ul>
   <div class="wide-strip">
     <h3 data-i18n="eng.strip.h">Honest limits</h3>
-    <p data-i18n="eng.strip.p">These engines advise. People decide. Nothing on this page sets an offer, files a case, or moves money. Win probability at a given offer cannot be read off aggregate benchmarks, and is not claimed.</p>
+    <p data-i18n="eng.strip.p">The engines advise; people decide. Nothing here sets an offer, files a case, or moves money. Win probability at a given offer cannot be read off aggregate benchmarks, and is not claimed.</p>
   </div>
   <div class="cta-row" style="margin-top:2.2rem">
       <a class="btn btn-primary" href="pilot.html" data-i18n="eng.status">See pilot status</a>
@@ -113,13 +113,13 @@ window.PAGE_I18N = {
     "eng.a13.h": "Verificación del QPA (A13)",
     "eng.a13.p": "El QPA declarado se contrasta contra la reclamación y contra el historial del propio pagador para el mismo código. No recalcula la tasa mediana contratada del pagador — esos datos son del pagador.",
     "eng.a14.h": "Optimización del monto de oferta (A14)",
-    "eng.a14.p": "Escenarios conservador, base y agresivo anclados a medianas de referencia de CMS y a nuestro historial. Recomienda; nunca fija la oferta. Sin datos suficientes, lo dice.",
+    "eng.a14.p": "Escenarios conservador, base y agresivo anclados a medianas de referencia de CMS y a nuestro historial. El motor recomienda un monto; no fija la oferta, y cuando los datos son insuficientes lo dice.",
     "eng.a15.h": "Puntuación del comportamiento del pagador (A15)",
     "eng.a15.p": "Tasa de éxito, tendencia a acordar, contraofertas, tiempo de pago y laudos impagos por pagador — cada tasa con su denominador.",
     "eng.a16.h": "Detección de duplicados (A16)",
-    "eng.a16.p": "Duplicados exactos y casi duplicados puntuados en la admisión, con cada punto nombrado.",
+    "eng.a16.p": "Los duplicados exactos se detectan en la admisión y los casi duplicados se puntúan, con cada punto nombrado.",
     "eng.a17.h": "Minería de patrones de denegación (A17)",
-    "eng.a17.p": "Frecuencias CARC/RARC, dólares y mezcla de categorías por pagador, con implicaciones IDR en lenguaje claro.",
+    "eng.a17.p": "Las frecuencias CARC/RARC, los dólares y la mezcla de categorías se informan por pagador, con las implicaciones IDR en lenguaje claro.",
     "eng.list.1": "Motor de elegibilidad",
     "eng.list.2": "Motor de plazos y ventana de presentación",
     "eng.list.3": "Máquina de estados del flujo del caso",
