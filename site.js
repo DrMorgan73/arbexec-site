@@ -45,6 +45,24 @@
       }
     });
     if (d["title"]) document.title = d["title"];
+    var meta = document.querySelector('meta[name="description"]');
+    if (meta) {
+      if (meta.dataset.enContent === undefined) meta.dataset.enContent = meta.getAttribute("content");
+      var page = location.pathname.split("/").pop() || "index.html";
+      var metaEs = {
+      "capture.html": "La capa de captura de ARBEXEC: revisión por lotes de la cohorte, detección de pago insuficiente y recodificación, clasificación de códigos de denegación y radar de plazos.",
+      "contact.html": "Hable con IEC sobre ARBEXEC para su hospital o práctica.",
+      "demo.html": "Vea ARBEXEC: un solo CNDA de IEC cubre todos los productos de IEC y abre una visita guiada. Sin demostración pública ni acceso de demostración.",
+      "engines.html": "Los 29 motores con nombre de ARBEXEC, incluidos los cinco algoritmos añadidos el 12 de diciembre de 2026: verificación del QPA, optimización de ofertas, puntuación del comportamiento del pagador, detección de duplicados y minería de patrones de denegación.",
+      "for-providers.html": "ARBEXEC para hospitales, sistemas de salud y prácticas médicas con disputas de pago fuera de la red.",
+      "index.html": "ARBEXEC prepara casos federales de Resolución Independiente de Disputas (IDR) bajo la Ley Sin Sorpresas para hospitales y prácticas. IEC prepara y califica. IEC no presenta.",
+      "pilot.html": "Estado del piloto de ARBEXEC: en piloto con organizaciones proveedoras, cero casos presentados hasta la fecha, solo datos sintéticos, preparación para el Gateway IDR del 15 de enero de 2027 con seguimiento.",
+      "rules.html": "Las reglas federales de IDR que ARBEXEC aplica a cada reclamación, en lenguaje claro, cada una con su cita en 45 CFR 149.510.",
+      "why.html": "Por qué funciona ARBEXEC: sin selección de favoritos, veredictos citados, plazos que controlan cada ventana, datos tras la puerta de acceso y cifras verificadas por personas.",
+      "workflow.html": "El flujo de trabajo de ARBEXEC: admisión, elegibilidad citada, negociación abierta, armado del paquete, entrega a la entidad IDR certificada y seguimiento del resultado."
+      };
+      meta.setAttribute("content", lang === "es" && metaEs[page] ? metaEs[page] : meta.dataset.enContent);
+    }
     document.querySelectorAll(".lang-toggle button").forEach(function (b) {
       b.setAttribute("aria-pressed", b.dataset.lang === lang ? "true" : "false");
     });
